@@ -14,7 +14,9 @@ Why this line should win, against the published judge brief:
    one machine guaranteed to fail at the worst moment) rather than
    generic talk about "work".
 3. The laugh lands in the last few words: "printing money". The whole
-   line walks toward that final beat, and the twist only arrives there.
+   line walks toward that final beat, and the twist only arrives there —
+   the literal printer jam becomes, in finance's eyes, the literal
+   money-printing the company always jokes about.
 4. Clear on one reading: printer jam + budget meeting + printing money
    needs no explanation.
 5. Fresh wording: this exact line is an original composition, not a
